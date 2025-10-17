@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LoginPage3132_TugasPraktikum2</string>
+    <string name="login">LOGIN</string>
+    <string name="username">Username :</string>
+    <string name="pass">Password :</string>
+    <string name="forgotpass">Forgot Password?</string>
+    <string name="blmadaakun">Belum Punya Akun?</string>
+    <string name="daftar">Daftar Sekarang</string>
+    <string name="email">Email :</string>
+    <string name="signup">SIGN UP</string>
+</resources>
