@@ -8,4 +8,13 @@
     <string name="daftar">Daftar Sekarang</string>
     <string name="email">Email :</string>
     <string name="signup">SIGN UP</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Ini adalah Halaman Dashboard</string>
+    <string-array name="pilihandomisili">
+        <item>Pilih Domisili</item>
+        <item>Yogyakarta</item>
+        <item>Jakarta</item>
+        <item>Bandung</item>
+        <item>Surabaya</item>
+    </string-array>
 </resources>
